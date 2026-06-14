@@ -1,6 +1,6 @@
 # Mini Blog Post Manager
 
-Full-stack MyPustak assignment with a FastAPI backend and React TypeScript frontend.
+This is my Full-stack MyPustak assignment with a FastAPI backend and React TypeScript frontend.
 
 ## Features
 
